@@ -1,0 +1,835 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>正恒长腿兮兮舞蹈热舞_长腿热舞教学_国风热舞舞台</title>
+<meta name="description" content="正恒长腿兮兮舞蹈热舞品牌官网，专注长腿舞蹈热舞编排与舞台演出，提供长腿热舞教学、国风热舞作品集与巡演档期，欢迎合作与学习。">
+<meta name="keywords" content="正恒长腿兮兮舞蹈热舞,长腿热舞教学,国风热舞舞台,热舞编排,舞蹈演出">
+<meta property="og:title" content="正恒长腿兮兮舞蹈热舞_长腿热舞教学_国风热舞舞台">
+<meta property="og:description" content="正恒长腿兮兮舞蹈热舞品牌官网，专注长腿舞蹈热舞编排与舞台演出，提供长腿热舞教学与巡演档期。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.zhengheng-xi-dance.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "正恒长腿兮兮舞蹈热舞",
+  "alternateName": "兮兮热舞工作室",
+  "url": "https://www.zhengheng-xi-dance.example/",
+  "description": "正恒长腿兮兮舞蹈热舞，专注长腿热舞编排、国风热舞舞台与长腿热舞教学。",
+  "foundingDate": "2019-04-18",
+  "founder": {"@type": "Person", "name": "兮兮"},
+  "areaServed": ["北京", "上海", "成都", "杭州", "深圳"],
+  "sameAs": ["https://weibo.example/xi-dance", "https://douyin.example/xi-dance"]
+}
+</script>
+<style>
+:root{
+  --main:#c0264f;
+  --main-deep:#8c1136;
+  --accent:#f2a7bb;
+  --ink:#1c1f2b;
+  --ink-soft:#4a5064;
+  --line:#e8e3e6;
+  --bg:#fbf7f8;
+  --bg-alt:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(28,31,43,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--main);text-decoration:none;}
+a:hover{color:var(--main-deep);}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+h2{font-size:clamp(1.35rem,3.6vw,2rem);}
+h3{font-size:clamp(1.05rem,2.4vw,1.25rem);}
+p{margin:0 0 1em;color:var(--ink-soft);}
+.wrap{width:min(1160px,92%);margin:0 auto;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{font-weight:800;font-size:1.12rem;color:var(--main-deep);letter-spacing:.5px;display:flex;align-items:center;gap:.5rem;}
+.logo-dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--main),var(--accent));box-shadow:0 0 0 4px rgba(192,38,79,.12);}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .7rem;font-size:.9rem;color:var(--ink);cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--main);outline-offset:2px;}
+.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.92rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#fdeef2;color:var(--main-deep);outline:none;}
+.btn{
+  display:inline-block;padding:.62rem 1.2rem;border-radius:999px;font-weight:600;font-size:.93rem;
+  cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--main),var(--main-deep));color:#fff;box-shadow:0 8px 20px rgba(192,38,79,.28);}
+.btn-primary:hover{transform:translateY(-2px);color:#fff;box-shadow:0 12px 26px rgba(192,38,79,.36);}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink);}
+.btn-ghost:hover{border-color:var(--main);color:var(--main-deep);transform:translateY(-2px);}
+.btn:focus-visible{outline:2px solid var(--main);outline-offset:3px;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#2a0a18 0%,#5b0f2c 45%,#c0264f 100%);
+  color:#fff;padding:clamp(2.6rem,7vw,5rem) 0 clamp(3rem,8vw,5.5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -6% -30% 55%;
+  width:60vw;height:60vw;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(242,167,187,.45),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.7rem,5vw,3rem);color:#fff;margin-bottom:.5em;}
+.hero h1 span{color:var(--accent);}
+.hero p{color:rgba(255,255,255,.86);font-size:clamp(.95rem,2vw,1.08rem);max-width:43ch;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;}
+.tag{
+  font-size:.8rem;padding:.28rem .75rem;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);color:#fff;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;}
+.hero-media{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.38);}
+.hero-media img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.94);color:var(--main-deep);
+  padding:.55rem .9rem;border-radius:12px;font-size:.82rem;font-weight:700;line-height:1.4;
+}
+
+/* Stats */
+.stats{background:var(--bg-alt);border-bottom:1px solid var(--line);}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0;}
+.stat{text-align:center;padding:.4rem;}
+.stat b{display:block;font-size:clamp(1.3rem,3.4vw,1.9rem);color:var(--main);letter-spacing:.5px;}
+.stat span{font-size:.85rem;color:var(--ink-soft);}
+
+/* Section base */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0;}
+.sec-head{max-width:760px;margin-bottom:2rem;}
+.sec-head .eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.5px;
+  color:var(--main);background:#fdeef2;padding:.28rem .8rem;border-radius:999px;margin-bottom:.9rem;
+}
+.sec-head p{font-size:.98rem;}
+
+/* Filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--main);color:var(--main-deep);}
+.chip[aria-pressed="true"]{background:var(--main);border-color:var(--main);color:#fff;box-shadow:0 6px 16px rgba(192,38,79,.25);}
+.chip:focus-visible{outline:2px solid var(--main);outline-offset:2px;}
+.search-box{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem;}
+.search-box input{
+  flex:1 1 240px;padding:.6rem .9rem;border-radius:12px;border:1px solid var(--line);
+  font-size:.92rem;font-family:inherit;color:var(--ink);background:#fff;
+}
+.search-box input:focus{outline:none;border-color:var(--main);box-shadow:0 0 0 3px rgba(192,38,79,.12);}
+.search-hint{font-size:.84rem;color:var(--ink-soft);min-height:1.4em;}
+
+/* Cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.4rem;}
+.card{
+  background:var(--bg-alt);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#f0cfd9;}
+.card-img{position:relative;overflow:hidden;}
+.card-img img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s;}
+.card:hover .card-img img{transform:scale(1.06);}
+.card-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.94);color:var(--main-deep);
+  font-size:.74rem;font-weight:700;padding:.22rem .6rem;border-radius:8px;
+}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{margin:0;font-size:1.05rem;color:var(--ink);}
+.card-body p{font-size:.88rem;margin:0;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--ink-soft);}
+.act-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;padding:.22rem .7rem;
+  font-size:.8rem;color:var(--ink-soft);cursor:pointer;transition:.2s;font-family:inherit;
+}
+.act-btn:hover{border-color:var(--main);color:var(--main-deep);}
+.act-btn.liked{background:#fdeef2;border-color:var(--main);color:var(--main-deep);font-weight:700;}
+.act-btn.saved{background:var(--main);border-color:var(--main);color:#fff;font-weight:700;}
+.act-btn:focus-visible{outline:2px solid var(--main);outline-offset:2px;}
+
+/* About split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.split-media img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;}
+.check-list{list-style:none;padding:0;margin:.8rem 0 1.4rem;display:grid;gap:.6rem;}
+.check-list li{position:relative;padding-left:1.7rem;font-size:.93rem;color:var(--ink-soft);}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;width:1.2rem;height:1.2rem;border-radius:50%;
+  background:#fdeef2;color:var(--main);font-size:.72rem;display:grid;place-items:center;font-weight:700;
+}
+
+/* Timeline */
+.timeline{list-style:none;padding:0;margin:0;display:grid;gap:1.1rem;}
+.timeline li{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--main);
+  border-radius:12px;padding:1rem 1.2rem;transition:box-shadow .25s,transform .25s;
+}
+.timeline li:hover{box-shadow:var(--shadow);transform:translateX(4px);}
+.timeline .yr{font-size:.8rem;font-weight:700;color:var(--main);letter-spacing:.5px;}
+.timeline h3{font-size:1rem;margin:.15rem 0 .3rem;}
+.timeline p{font-size:.88rem;margin:0;}
+
+/* Courses */
+.course-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.3rem;}
+.course{
+  background:linear-gradient(180deg,#fff,#fdf3f6);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;transition:.25s;
+}
+.course:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#f0cfd9;}
+.course .price{font-size:1.5rem;font-weight:800;color:var(--main-deep);}
+.course .price small{font-size:.8rem;font-weight:400;color:var(--ink-soft);}
+.course ul{margin:.2rem 0 1rem;padding-left:1.1rem;font-size:.87rem;color:var(--ink-soft);}
+.course ul li{margin-bottom:.3rem;}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:880px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:.98rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+  align-items:center;font-family:inherit;
+}
+.faq-q:focus-visible{outline:2px solid var(--main);outline-offset:-2px;}
+.faq-q .sign{color:var(--main);font-weight:800;transition:transform .25s;flex:none;}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);}
+.faq-a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease;}
+.faq-item.open .faq-a{grid-template-rows:1fr;}
+.faq-a > div{overflow:hidden;}
+.faq-a p{padding:0 1.2rem 1.1rem;margin:0;font-size:.9rem;}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#2a0a18,#8c1136 70%,#c0264f);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,5vw,3rem);text-align:center;
+  box-shadow:0 18px 44px rgba(140,17,54,.3);
+}
+.cta h2{color:#fff;}
+.cta p{color:rgba(255,255,255,.85);max-width:56ch;margin-left:auto;margin-right:auto;}
+.cta .btn-ghost{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.4);color:#fff;}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;}
+
+/* Footer */
+.site-footer{background:#181a24;color:#c9cbd6;padding:2.6rem 0 1.4rem;margin-top:0;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.86rem;}
+.site-footer a{color:#c9cbd6;}
+.site-footer a:hover{color:var(--accent);}
+.site-footer p{color:#9a9db0;font-size:.86rem;}
+.footer-bottom{border-top:1px solid #2a2d3a;margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#8b8fa3;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1c1f2b;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.86rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;box-shadow:0 10px 26px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--main);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(192,38,79,.35);opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--main-deep);transform:translateY(-3px);}
+.to-top:focus-visible{outline:2px solid #fff;outline-offset:3px;}
+
+/* Responsive */
+@media (max-width:1024px){
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-media{order:-1;}
+  .split{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    display:none;position:absolute;left:4%;right:4%;top:100%;background:#fff;
+    border:1px solid var(--line);border-radius:14px;padding:.6rem;box-shadow:var(--shadow);
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.15rem;}
+  .main-nav a{padding:.6rem .8rem;border-radius:10px;}
+  .stats-grid{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .header-inner .btn-primary{display:none;}
+  body{font-size:.97rem;}
+}
+@media (max-width:480px){
+  .hero-tags{gap:.35rem;}
+  .cards{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo"><span class="logo-dot" aria-hidden="true"></span>正恒长腿兮兮舞蹈热舞</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">品牌介绍</a></li>
+        <li><a href="#works">热舞作品</a></li>
+        <li><a href="#method">教学体系</a></li>
+        <li><a href="#stage">舞台足迹</a></li>
+        <li><a href="#courses">课程与档期</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-primary" href="#contact">预约演出</a>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>正恒长腿兮兮舞蹈热舞：让<span>长腿</span>线条成为舞台的语言</h1>
+        <p>正恒长腿兮兮舞蹈热舞以长腿优势为核心表达，把国风身韵、力量控制与都市热舞节奏融合成一套辨识度极高的舞台风格。从商演、巡演到短视频作品，我们用稳定的编排水准与成熟的舞者梯队，为每一次登场交付完整的热舞方案。</p>
+        <div class="hero-tags">
+          <span class="tag">长腿热舞</span>
+          <span class="tag">国风热舞舞台</span>
+          <span class="tag">热舞编排</span>
+          <span class="tag">商演驻场</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看热舞作品</a>
+          <a class="btn btn-ghost" href="#courses">了解长腿热舞教学</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=1200&q=80" alt="正恒长腿兮兮舞蹈热舞舞者在舞台灯光下完成长腿热舞定格动作" loading="eager" width="1200" height="900">
+        <span class="hero-badge">正恒长腿兮兮舞蹈热舞<br>2026 巡演季 · 排练实录</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="stats" aria-label="品牌数据">
+    <div class="wrap stats-grid">
+      <div class="stat"><b>480+</b><span>公开热舞舞台作品</span></div>
+      <div class="stat"><b>7 年</b><span>长腿热舞编排经验</span></div>
+      <div class="stat"><b>26 城</b><span>巡演与商演覆盖城市</span></div>
+      <div class="stat"><b>1900+</b><span>线下长腿热舞教学学员</span></div>
+    </div>
+  </div>
+
+  <section id="intro">
+    <div class="wrap split">
+      <div class="split-media">
+        <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=1100&q=80" alt="兮兮在排练厅带领舞者练习长腿热舞的伸展与重心控制" loading="lazy" width="1100" height="825">
+      </div>
+      <div>
+        <div class="sec-head" style="margin-bottom:1rem;">
+          <span class="eyebrow">品牌介绍</span>
+          <h2>正恒长腿兮兮舞蹈热舞在做什么</h2>
+        </div>
+        <p>正恒长腿兮兮舞蹈热舞成立于 2019 年，由舞者兮兮创立，主张"长腿不是外形标签，而是可被训练、可被编排的舞台资产"。团队围绕长腿热舞这一主线，建立了编舞、教学、演出、内容制作四块能力，服务品牌发布会、城市巡演、综艺舞台与商业短视频等不同场景。</p>
+        <p>在风格上，正恒长腿兮兮舞蹈热舞没有把热舞做成单纯的快节奏堆叠。我们的编排强调下肢延伸与躯干控制的对比——长腿负责叙事与线条，核心负责爆发与停顿，音乐的层次由此被放大，观众记住的往往是那一拍陡然静止的延伸动作，而不是满场的连续动作。</p>
+        <ul class="check-list">
+          <li>自有舞者梯队，签约舞者超过 30 人，可承接 3 至 12 人不同规模的阵容</li>
+          <li>全流程交付：概念提案、音乐剪辑、走位设计、服装建议、现场调度</li>
+          <li>长腿热舞教学体系，从零基础体态到舞台成品舞分三阶推进</li>
+          <li>提供巡演档期公开表，方便品牌方与主办方提前锁档</li>
+        </ul>
+        <a class="btn btn-primary" href="#method">查看教学体系详情</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" style="background:var(--bg-alt);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">热舞作品</span>
+        <h2>正恒长腿兮兮舞蹈热舞 · 精选作品集</h2>
+        <p>以下作品涵盖国风热舞、都市热舞与镜像双人热舞三类长腿热舞编排方向。你可以用标签筛选，或直接搜索作品名称与关键词，找到与你场景最接近的一支。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部作品</button>
+        <button class="chip" data-filter="guofeng" aria-pressed="false">国风热舞</button>
+        <button class="chip" data-filter="urban" aria-pressed="false">都市热舞</button>
+        <button class="chip" data-filter="stage" aria-pressed="false">舞台驻场</button>
+      </div>
+
+      <div class="search-box">
+        <input type="search" id="workSearch" placeholder="搜索作品名、关键词或场景，例如：国风、发布会、双人" aria-label="搜索热舞作品">
+        <button class="btn btn-ghost" type="button" id="clearSearch">清空</button>
+      </div>
+      <p class="search-hint" id="searchHint" aria-live="polite"></p>
+
+      <div class="cards" id="workGrid">
+
+        <article class="card" data-tag="guofeng" data-keywords="国风 水袖 巡演 开场">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1518609878373-06d740f60d8b?auto=format&fit=crop&w=900&q=80" alt="国风长腿热舞作品《行云》舞者在灯光下舒展长腿完成延伸动作" loading="lazy" width="900" height="563">
+            <span class="card-tag">国风热舞</span>
+          </div>
+          <div class="card-body">
+            <h3>《行云》｜巡演开场长腿热舞</h3>
+            <p>以古琴鼓点切入，前段用缓慢延伸建立长腿线条，中段转入密集鼓点完成爆发式转身，适合作为城市巡演的开场作品。</p>
+            <div class="card-meta">
+              <button class="act-btn like-btn" data-likes="128">赞 128</button>
+              <button class="act-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="urban" data-keywords="都市 发布会 镜面 高跟">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?auto=format&fit=crop&w=900&q=80" alt="都市热舞作品《镜面关系》双人长腿热舞在镜面舞台上同步踢腿" loading="lazy" width="900" height="563">
+            <span class="card-tag">都市热舞</span>
+          </div>
+          <div class="card-body">
+            <h3>《镜面关系》｜双人长腿热舞</h3>
+            <p>双人镜像走位，用错位半拍制造视觉层次。长腿交叉与同步点地构成主要记忆点，适合品牌发布会与镜面舞台场地。</p>
+            <div class="card-meta">
+              <button class="act-btn like-btn" data-likes="96">赞 96</button>
+              <button class="act-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="stage" data-keywords="驻场 灯光 节奏 群舞">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1542156822-6924d1a71ace?auto=format&fit=crop&w=900&q=80" alt="舞台驻场长腿热舞群舞在红色灯光中完成齐整的队列变换" loading="lazy" width="900" height="563">
+            <span class="card-tag">舞台驻场</span>
+          </div>
+          <div class="card-body">
+            <h3>《脉冲》｜八人群舞驻场版</h3>
+            <p>为剧场驻场设计的八人版本，队形在三角与斜线之间切换，用统一的长腿角度对齐强化舞台纵深感，节奏卡点明确。</p>
+            <div class="card-meta">
+              <button class="act-btn like-btn" data-likes="74">赞 74</button>
+              <button class="act-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="guofeng" data-keywords="国风 竹影 短视频 节气">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=900&q=80" alt="国风长腿热舞短视频《竹影》舞者在竹影投影前完成抬腿定格" loading="lazy" width="900" height="563">
+            <span class="card-tag">国风热舞</span>
+          </div>
+          <div class="card-body">
+            <h3>《竹影》｜节气短视频长腿热舞</h3>
+            <p>为节气 Campaign 拍摄的竖版作品，全程采用低角度拍摄放大长腿比例，动作控制在 15 秒内完成一次完整叙事。</p>
+            <div class="card-meta">
+              <button class="act-btn like-btn" data-likes="112">赞 112</button>
+              <button class="act-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="urban" data-keywords="都市 快闪 街头 节奏">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1504609773096-104ff2c73ba4?auto=format&fit=crop&w=900&q=80" alt="城市快闪都市热舞作品舞者在广场上完成长腿热舞的快闪段落" loading="lazy" width="900" height="563">
+            <span class="card-tag">都市热舞</span>
+          </div>
+          <div class="card-body">
+            <h3>《街角频率》｜城市快闪版</h3>
+            <p>面向商业综合体中庭快闪的长腿热舞，动作幅度经过现场空间测算，保证在硬质地面上完成滑步与急停的安全落地。</p>
+            <div class="card-meta">
+              <button class="act-btn like-btn" data-likes="58">赞 58</button>
+              <button class="act-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="stage" data-keywords="闭幕 群舞 大屏 巡演">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?auto=format&fit=crop&w=900&q=80" alt="巡演闭幕长腿热舞《潮汐》舞者在蓝色大屏前排出斜线队列" loading="lazy" width="900" height="563">
+            <span class="card-tag">舞台驻场</span>
+          </div>
+          <div class="card-body">
+            <h3>《潮汐》｜巡演闭幕群舞</h3>
+            <p>十二人闭幕作品，与大屏视觉联动，用起伏的队列模拟潮汐。长腿抬升角度由舞台前区到后区逐级递增，形成强烈纵深。</p>
+            <div class="card-meta">
+              <button class="act-btn like-btn" data-likes="89">赞 89</button>
+              <button class="act-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="method">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">教学体系</span>
+        <h2>长腿热舞教学：三阶训练把线条练成能力</h2>
+        <p>正恒长腿兮兮舞蹈热舞的长腿热舞教学不是把动作拆碎背下来，而是按"体态—控制—表达"三段推进。很多学员起初以为长腿热舞只是腿抬得高，真正训练后才发现，抬腿之前的重心位置、抬腿之后的一秒停顿，才是决定画面质感的地方。</p>
+      </div>
+      <div class="course-grid">
+        <div class="course">
+          <h3>第一阶 · 体态与线条</h3>
+          <p>建立骨盆中立、膝盖朝向与脚踝稳定的基础认知，让长腿动作在没有代偿的情况下完成。训练以地面延伸与小幅度控制为主。</p>
+          <ul>
+            <li>开髋与骨盆控制基础组合</li>
+            <li>腿部延伸线条与脚尖走向训练</li>
+            <li>呼吸节奏与肢体延迟</li>
+          </ul>
+          <div class="price">¥ 680 <small>/ 8 课时</small></div>
+        </div>
+        <div class="course">
+          <h3>第二阶 · 力量与卡点</h3>
+          <p>把核心力量与下肢爆发结合起来，解决"腿抬得高但落不稳"的问题。加入热舞常见的急停、切拍与重心转换训练。</p>
+          <ul>
+            <li>核心抗旋转与单腿稳定训练</li>
+            <li>切拍卡点与动作瞬间静止</li>
+            <li>组合速率切换练习</li>
+          </ul>
+          <div class="price">¥ 880 <small>/ 10 课时</small></div>
+        </div>
+        <div class="course">
+          <h3>第三阶 · 成品舞与舞台表达</h3>
+          <p>进入完整长腿热舞成品舞排练，加入镜头意识、走位调度与情绪处理，完成一段可上台、可拍摄的作品。</p>
+          <ul>
+            <li>成品舞全流程排练</li>
+            <li>镜面拍摄与镜头走位</li>
+            <li>结课舞台呈現与回放点评</li>
+          </ul>
+          <div class="price">¥ 1280 <small>/ 12 课时</small></div>
+        </div>
+      </div>
+      <p style="margin-top:1.6rem;font-size:.9rem;">说明：三阶课程可连续报名，也可按阶段单独进入。每班人数控制在 12 人以内，保证每位学员在长腿热舞训练中获得足够的一对一纠正时间。</p>
+    </div>
+  </section>
+
+  <section id="stage" style="background:var(--bg-alt);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">舞台足迹</span>
+        <h2>从排练厅到舞台：正恒长腿兮兮舞蹈热舞的发展脉络</h2>
+        <p>七年时间，正恒长腿兮兮舞蹈热舞从一支三人小舞团走到今天具备完整交付能力的团队。以下节点记录了我们在长腿热舞方向上的关键推进。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="yr">2019</span>
+          <h3>成立与首支国风热舞作品</h3>
+          <p>兮兮与两位舞者组成初始阵容，在排练厅完成第一支国风长腿热舞作品，确立了以线条叙事为核心的编排方向。</p>
+        </li>
+        <li>
+          <span class="yr">2021</span>
+          <h3>建立长腿热舞教学体系</h3>
+          <p>将舞台经验整理为三阶教学框架，首批线下班结课，学员开始进入商业拍摄与小型舞台演出。</p>
+        </li>
+        <li>
+          <span class="yr">2023</span>
+          <h3>启动城市巡演与品牌合作</h3>
+          <p>舞者梯队扩充至 30 人，完成首轮多城巡演，并为多个消费品牌提供发布会长腿热舞定制编排。</p>
+        </li>
+        <li>
+          <span class="yr">2025</span>
+          <h3>舞台驻场与影像内容并行</h3>
+          <p>推出剧场驻场版本群舞，同时建立竖版短视频内容线，让长腿热舞作品在线上与线下同步积累观众。</p>
+        </li>
+        <li>
+          <span class="yr">2026</span>
+          <h3>巡演季与教学开放</h3>
+          <p>新一轮巡演季排练已启动，长腿热舞教学目标扩展至更多城市，同时开放品牌定制与服务档期查询。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="courses">
+    <div class="wrap" style="max-width:920px;">
+      <div class="sec-head">
+        <span class="eyebrow">课程与档期</span>
+        <h2>近期开课与演出档期</h2>
+        <p>以下为现阶段已确认的长腿热舞课程与演出档期，具体人数、场地与配置可在预约时沟通调整。</p>
+      </div>
+      <div class="cards">
+        <div class="card" style="border-color:#f0cfd9;">
+          <div class="card-body">
+            <h3>基础班 · 长腿线条入门</h3>
+            <p>适合零基础学员，重点解决体态与腿部延伸线条。小班教学，含结课视频拍摄。</p>
+            <div class="card-meta"><span>每周六上午 · 剩 4 位</span><span style="color:var(--main);font-weight:700;">可预约</span></div>
+          </div>
+        </div>
+        <div class="card" style="border-color:#f0cfd9;">
+          <div class="card-body">
+            <h3>进阶班 · 成品舞排练</h3>
+            <p>面向有一定热舞基础的学员，整期完成一支完整长腿热舞作品并参与结课舞台。</p>
+            <div class="card-meta"><span>每周日下午 · 剩 6 位</span><span style="color:var(--main);font-weight:700;">可预约</span></div>
+          </div>
+        </div>
+        <div class="card" style="border-color:#f0cfd9;">
+          <div class="card-body">
+            <h3>品牌定制 · 舞台热舞</h3>
+            <p>按品牌主题定制长腿热舞编排，含音乐剪辑、走位设计与现场带演，支持多城市巡演执行。</p>
+            <div class="card-meta"><span>档期滚动排定</span><span style="color:var(--main);font-weight:700;">咨询档期</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于长腿热舞，大家最常问的几个问题</h2>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有舞蹈基础，能学正恒长腿兮兮舞蹈热舞的课程吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div><p>可以。基础班从骨盆位置、膝盖朝向与脚踝稳定开始教，不要求先有柔韧度。多数零基础学员在 6 到 8 节课后能完成一段节奏较慢的长腿热舞片段。</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">长腿热舞是不是只适合身材条件好的人？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div><p>不是。长腿热舞强调的是线条的延伸感和动作的完整度，腿部比例会带来画面优势，但真正决定观感的是重心控制与动作停顿。课程会用专门的延伸训练帮助学员建立这种控制。</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">品牌方定制一支长腿热舞大约需要多久准备？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div><p>常规规模为 3 到 8 人的作品，从确认概念到交付排练完成大约需要 3 到 4 周；若包含音乐重新剪辑、服装沟通与多城巡演执行，建议提前 6 到 8 周锁定档期。</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">舞台上多人长腿热舞，队形是怎么设计的？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div><p>队形会根据场地纵深与镜头机位先做一轮测算，再决定采用斜线、三角还是前后分层。核心目标是让每一排舞者的腿部角度在镜头中都能被清楚读出，避免后排被前排遮挡。</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">课程结课后有上台或拍摄的机会吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div><p>进阶班每期都有结课舞台呈現并录像回放；表现稳定的学员可以进入舞者储备名单，参与后续商演、巡演与短视频内容拍摄。</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <h2>和正恒长腿兮兮舞蹈热舞一起，把长腿热舞搬上你的舞台</h2>
+        <p>无论你是在筹备一场城市巡演、品牌发布会，还是想系统学习长腿热舞，都可以先与我们聊聊场景、预算与时间。我们会在一个工作日内给出初步方案与档期反馈。</p>
+        <div class="hero-actions" style="justify-content:center;margin-top:1.4rem;">
+          <a class="btn btn-primary" href="mailto:hello@zhengheng-xi-dance.example">发送合作需求</a>
+          <button class="btn btn-ghost" type="button" id="copyLink">复制页面链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>正恒长腿兮兮舞蹈热舞</h4>
+        <p>以长腿线条为核心表达的热舞品牌，提供热舞编排、舞台演出、长腿热舞教学与影像内容制作。用稳定的交付能力，把每一支长腿热舞送上它该去的舞台。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#intro">品牌介绍</a></li>
+          <li><a href="#works">热舞作品</a></li>
+          <li><a href="#method">教学体系</a></li>
+          <li><a href="#stage">舞台足迹</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务内容</h4>
+        <ul>
+          <li><a href="#courses">长腿热舞课程</a></li>
+          <li><a href="#contact">品牌定制编排</a></li>
+          <li><a href="#works">国风热舞舞台</a></li>
+          <li><a href="#works">舞台驻场演出</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>邮箱：hello@zhengheng-xi-dance.example</li>
+          <li>排练基地：北京市朝阳区创意园区 B 座</li>
+          <li>合作城市：北京 · 上海 · 成都 · 杭州 · 深圳</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 正恒长腿兮兮舞蹈热舞 · 保留所有权利</span>
+      <span>长腿热舞教学 · 国风热舞舞台 · 热舞编排</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toastEl.classList.remove('show');
+    }, 2200);
+  }
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* Filter + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var searchInput = document.getElementById('workSearch');
+  var searchHint = document.getElementById('searchHint');
+  var clearBtn = document.getElementById('clearSearch');
+  var activeFilter = 'all';
+
+  function applyFilters(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOK = (activeFilter === 'all') || (card.getAttribute('data-tag') === activeFilter);
+      var text = (card.getAttribute('data-keywords') + ' ' + card.textContent).toLowerCase();
+      var qOK = !q || text.indexOf(q) !== -1;
+      var show = tagOK && qOK;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(q || activeFilter !== 'all'){
+      searchHint.textContent = '当前筛选结果：' + visible + ' 支长腿热舞作品' + (q ? '（关键词："' + searchInput.value.trim() + '"）' : '');
+    } else {
+      searchHint.textContent = '';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilters);
+  clearBtn.addEventListener('click', function(){
+    searchInput.value = '';
+    activeFilter = 'all';
+    chips.forEach(function(c){
+      c.setAttribute('aria-pressed', c.getAttribute('data-filter') === 'all' ? 'true' : 'false');
+    });
+    applyFilters();
+    searchInput.focus();
+  });
+
+  /* Like & save */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      if(btn.classList.toggle('liked')){
+        btn.textContent = '赞 ' + (base + 1);
+      } else {
+        btn.textContent = '赞 ' + base;
+      }
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.toggle('saved')){
+        btn.textContent = '已收藏';
+      } else {
+        btn.textContent = '收藏';
+      }
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* Copy link */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，欢迎分享给主办方');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+})();
+</script>
+</body>
+</html>
